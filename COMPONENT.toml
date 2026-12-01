@@ -1,0 +1,7 @@
+[component]
+name = "netcat"
+category = "network"
+engine = "network_diagnostics"
+language = "Rust"
+stability = "stable"
+description = "SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"

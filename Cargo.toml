@@ -1,0 +1,15 @@
+[package]
+name = "sigmaos-netcat"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS netcat-inspired network diagnostics tool"
+
+[lib]
+name = "sigmaos_netcat"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+log = "0.4"
+env_logger = "0.11"
