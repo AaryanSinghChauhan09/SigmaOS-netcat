@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-netcat/target/debug/sigmaos-netcat: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-netcat/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-netcat/src/main.rs
