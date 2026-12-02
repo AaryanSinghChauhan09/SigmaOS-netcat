@@ -34,7 +34,8 @@ fn main() {
                 if rest.is_empty() {
                     return Err("Usage: listen <port>".into());
                 }
-                let port: u16 = rest[0].parse()
+                let port: u16 = rest[0]
+                    .parse()
                     .map_err(|e| format!("Invalid port: {}", e))?;
 
                 let config = NetcatConfig {
@@ -53,7 +54,8 @@ fn main() {
                     return Err("Usage: connect <host> <port>".into());
                 }
                 let host = rest[0].clone();
-                let port: u16 = rest[1].parse()
+                let port: u16 = rest[1]
+                    .parse()
                     .map_err(|e| format!("Invalid port: {}", e))?;
 
                 let config = NetcatConfig {

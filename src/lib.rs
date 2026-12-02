@@ -97,8 +97,10 @@ impl SigmaOSNetcat {
     }
 
     pub fn status_line(&self) -> String {
-        format!("netcat: mode={:?}, host={}, port={}",
-                self.config.mode, self.config.host, self.config.port)
+        format!(
+            "netcat: mode={:?}, host={}, port={}",
+            self.config.mode, self.config.host, self.config.port
+        )
     }
 }
 
