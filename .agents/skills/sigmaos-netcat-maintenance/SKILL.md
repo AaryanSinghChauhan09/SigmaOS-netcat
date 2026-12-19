@@ -1,6 +1,6 @@
 ---
 name: sigmaos-netcat-maintenance
-description: Maintain SigmaOS-netcat (system): SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer
+description: "Maintain SigmaOS-netcat (system): SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"
 ---
 
 # SigmaOS-netcat Maintenance & Parity Skill
