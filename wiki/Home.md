@@ -4,7 +4,7 @@ SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and da
 
 ## Overview
 
-`SigmaOS-netcat` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-netcat` — SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
