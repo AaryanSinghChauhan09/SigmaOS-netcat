@@ -3,7 +3,7 @@ name = "sigmaos-netcat"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS netcat-inspired network diagnostics tool"
+description = "SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"
 
 [lib]
 name = "sigmaos_netcat"
