@@ -6,7 +6,7 @@ SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and da
 
 SigmaOS-netcat is a SigmaOS component. **Language:** Rust · **Stability:** stable · **Category:** network
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-netcat`
 
 **Depends on:** (none)
 

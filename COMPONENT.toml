@@ -6,5 +6,9 @@ language = "Rust"
 stability = "stable"
 description = "SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"
 
+[contract]
+provides = ["sigmaos-netcat"]
+depends_on = []
+
 [maturity]
 status = "implemented"
