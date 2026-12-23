@@ -5,6 +5,7 @@ engine = "network_diagnostics"
 language = "rust"
 stability = "stable"
 description = "SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer"
+license = "GPL-3.0-or-later"
 
 [contract]
 provides = ["sigmaos-netcat"]
