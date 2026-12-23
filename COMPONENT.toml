@@ -1,5 +1,5 @@
 [component]
-name = "netcat"
+name = "SigmaOS-netcat"
 category = "network"
 engine = "network_diagnostics"
 language = "rust"
