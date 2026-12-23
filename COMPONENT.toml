@@ -11,4 +11,4 @@ provides = ["sigmaos-netcat"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
