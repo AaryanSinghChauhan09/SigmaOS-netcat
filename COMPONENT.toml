@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-netcat"
-category = "network"
+category = "Network"
 engine = "network_diagnostics"
 language = "rust"
 stability = "stable"
