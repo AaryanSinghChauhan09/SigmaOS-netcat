@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-netcat
-- **Description:** SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer
+- **Description:** Netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer
 - **Implementation:** Rust — 2 source file(s), ~210 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
+- **Working tree:** 5 uncommitted change(s)
 
 ## Connection status
 
